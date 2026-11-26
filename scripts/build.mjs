@@ -52,7 +52,7 @@ async function codeStats() {
 }
 
 function tokenStats() {
-  const raw = execFileSync('npx', ['-y', 'ccusage@latest', 'monthly', '--json', '--by-agent', '--since', `${YEAR}0101`],
+  const raw = execFileSync('npx', ['-y', 'ccusage@20.1.2', 'monthly', '--json', '--by-agent', '--since', `${YEAR}0101`],
     { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 64 << 20 });
   let total = 0, cacheRead = 0;
   for (const row of JSON.parse(raw).monthly) {
