@@ -1,9 +1,9 @@
 ### 你好，我是 wenping wang
 
-我做可以玩的网页、给 AI 用的设计规则，还有每天自动生成的新闻简报。大部分项目放在私有仓库里，所以下面的图里私有仓库占了多数。
+我做可以玩的网页、给 AI 用的设计规则，还有每天自动生成的新闻简报。大部分项目放在私有仓库里，下面的数字包含私有仓库。
 
-<img src="assets/contributions-light.svg#gh-light-mode-only" alt="每年贡献次数，分私有和公开仓库" width="100%">
-<img src="assets/contributions-dark.svg#gh-dark-mode-only" alt="每年贡献次数，分私有和公开仓库" width="100%">
+<img src="assets/year-light.svg#gh-light-mode-only" alt="今年的 commits、代码行数和 AI 编程 token" width="100%">
+<img src="assets/year-dark.svg#gh-dark-mode-only" alt="今年的 commits、代码行数和 AI 编程 token" width="100%">
 
 #### 可以玩的网页
 
@@ -29,4 +29,4 @@
 - [japan-tech-daily-digest](https://github.com/wifecooky/japan-tech-daily-digest)：日本科技社区，三语
 - [remote-work-daily-digest](https://github.com/wifecooky/remote-work-daily-digest)：远程办公和数字游民，三语
 
-<sub>贡献图每天由 GitHub Actions 更新（[scripts/build.mjs](scripts/build.mjs)）。私有仓库只计次数，不显示仓库名。</sub>
+<sub>每天更新（[scripts/build.mjs](scripts/build.mjs)）。commits 和代码行数来自 GitHub 各仓库默认分支的统计，token 来自本机 Claude Code 和 Codex 的日志（ccusage）。私有仓库只计数字，不显示仓库名。</sub>
