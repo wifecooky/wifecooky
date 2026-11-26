@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="128" viewBox="0 0 840 128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" role="img" aria-label="2026 年到目前：commits 5,002，代码增加 15,040,384 行、删除 4,274,113 行，AI 编程 token 145 亿">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="128" viewBox="0 0 840 128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" role="img" aria-label="2026 年到目前：commits 5,003，代码增加 15,040,514 行、删除 4,274,221 行，AI 编程 token 145 亿">
 <text x="0" y="16" font-size="18" font-weight="600" fill="#f0f6fc">2026 年到目前</text>
 <text x="840" y="16" text-anchor="end" font-size="12" fill="#9198a1">数据截至 2026-11-26</text>
 <line x1="226" x2="226" y1="38" y2="120" stroke="#3d444d"/>
 <line x1="556" x2="556" y1="38" y2="120" stroke="#3d444d"/>
-<text x="0" y="50" font-size="13" fill="#9198a1">Commits</text><text x="0" y="92" font-size="34" font-weight="600" fill="#f0f6fc">5,002</text><text x="0" y="116" font-size="12" fill="#9198a1">分布在 110 个仓库（含私有）</text>
+<text x="0" y="50" font-size="13" fill="#9198a1">Commits</text><text x="0" y="92" font-size="34" font-weight="600" fill="#f0f6fc">5,003</text><text x="0" y="116" font-size="12" fill="#9198a1">分布在 110 个仓库（含私有）</text>
 <text x="250" y="50" font-size="13" fill="#9198a1">代码行数（增加 / 删除）</text><text x="250" y="92" font-size="34" font-weight="600" fill="#f0f6fc"><tspan fill="#3fb950">+1504 万</tspan><tspan fill="#9198a1" font-weight="400"> / </tspan><tspan fill="#f85149">−427 万</tspan></text><text x="250" y="116" font-size="12" fill="#9198a1">含数据文件和生成文件</text>
 <text x="580" y="50" font-size="13" fill="#9198a1">AI 编程用掉的 token</text><text x="580" y="92" font-size="34" font-weight="600" fill="#f0f6fc">145 亿</text><text x="580" y="116" font-size="12" fill="#9198a1">95% 是缓存读取 · 按本机日志统计</text>
 </svg>
