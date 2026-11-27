@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="128" viewBox="0 0 840 128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" role="img" aria-label="2026 年到目前：commits 5,003，代码增加 15,040,514 行、删除 4,274,221 行，AI 编程 token 145 亿">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="128" viewBox="0 0 840 128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" role="img" aria-label="2026 年到目前：commits 5,005，代码增加 15,040,519 行、删除 4,274,226 行，AI 编程 token 145 亿">
 <text x="0" y="16" font-size="18" font-weight="600" fill="#1f2328">2026 年到目前</text>
-<text x="840" y="16" text-anchor="end" font-size="12" fill="#59636e">数据截至 2026-11-26</text>
+<text x="840" y="16" text-anchor="end" font-size="12" fill="#59636e">数据截至 2026-11-27</text>
 <line x1="226" x2="226" y1="38" y2="120" stroke="#d1d9e0"/>
 <line x1="556" x2="556" y1="38" y2="120" stroke="#d1d9e0"/>
-<text x="0" y="50" font-size="13" fill="#59636e">Commits</text><text x="0" y="92" font-size="34" font-weight="600" fill="#1f2328">5,003</text><text x="0" y="116" font-size="12" fill="#59636e">分布在 110 个仓库（含私有）</text>
+<text x="0" y="50" font-size="13" fill="#59636e">Commits</text><text x="0" y="92" font-size="34" font-weight="600" fill="#1f2328">5,005</text><text x="0" y="116" font-size="12" fill="#59636e">分布在 110 个仓库（含私有）</text>
 <text x="250" y="50" font-size="13" fill="#59636e">代码行数（增加 / 删除）</text><text x="250" y="92" font-size="34" font-weight="600" fill="#1f2328"><tspan fill="#1a7f37">+1504 万</tspan><tspan fill="#59636e" font-weight="400"> / </tspan><tspan fill="#cf222e">−427 万</tspan></text><text x="250" y="116" font-size="12" fill="#59636e">含数据文件和生成文件</text>
 <text x="580" y="50" font-size="13" fill="#59636e">AI 编程用掉的 token</text><text x="580" y="92" font-size="34" font-weight="600" fill="#1f2328">145 亿</text><text x="580" y="116" font-size="12" fill="#59636e">95% 是缓存读取 · 按本机日志统计</text>
 </svg>
